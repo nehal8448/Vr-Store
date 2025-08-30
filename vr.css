@@ -1,0 +1,250 @@
+
+#nav1 {
+    font-family: "Roboto";
+    color: #323f4b;
+}
+
+#nav2 {
+    font-family: "Roboto";
+    color: #323f4b;
+}
+
+#nav3 {
+    font-family: "Roboto";
+    color: #323f4b;
+}
+
+#nav4 {
+    font-family: "Roboto";
+    color: #323f4b;
+}
+
+.logo {
+    height: 50px;
+    width: 65px;
+}
+
+.bg {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-banner-bg.png");
+    height: 100vh;
+    background-size: cover;
+}
+
+.heading {
+    font-family: "Roboto";
+    font-weight: bold;
+    color: white;
+}
+
+.button {
+    background-color: #1a2137;
+    color: white;
+    height: 45px;
+    width: 120px;
+    border-radius: 8px;
+    border: 0px;
+}
+
+.features-section {
+    background-color: white;
+    margin-top: 45px;
+    margin-bottom: 45px;
+}
+
+.card-main-heading {
+    font-family: "Roboto";
+    color: #1f2933;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.feature-card {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.card-heading {
+    font-family: "Roboto";
+    color: #1f2933;
+    font-size: 28px;
+    font-weight: 300;
+}
+
+.description {
+    font-family: "Roboto";
+    color: #7b8794;
+    font-size: 18px;
+}
+
+.hilight {
+    color: #1f2933;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.more-section {
+    background-color: white;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.more-heading {
+    font-family: "Roboto";
+    font-size: 30px;
+    font-weight: bold;
+    color: #1f2933;
+    padding-top: 10px;
+}
+
+.more-description {
+    font-family: "Roboto";
+    font-size: 18px;
+    color: #7b8794;
+}
+
+.more-button {
+    background-color: #1a2137;
+    color: white;
+    font-family: "roboto";
+    font-size: 18px;
+    height: 50px;
+    width: 130px;
+    border-radius: 4px;
+    margin-bottom: 50px;
+}
+
+.contact-section {
+    background-color: #222b36;
+    text-align: center;
+    margin-top: 30px;
+    margin-top: 25px;
+}
+
+.contact-heading {
+    font-family: "Roboto";
+    font-size: 28px;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 15px;
+    margin-top: 25px;
+}
+
+.contact-button {
+    font-family: "Roboto";
+    font-size: 14px;
+    color: white;
+    background-color: #222b36;
+    height: 40px;
+    width: 120px;
+    border: 1px solid white;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-bottom: 30%;
+}
+
+
+.product-section {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.product-bg-1 {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-products-headset-img.png");
+    background-size: cover;
+    height: 70vh;
+    margin-bottom: 15px;
+    margin-right: 0px;
+}
+
+.product-bg-2 {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-products-headset-with-controllers-img.png");
+    background-size: cover;
+    height: 70vh;
+}
+
+.product-mainheading {
+    font-family: "Roboto";
+    font-size: 34px;
+    font-weight: bold;
+    color: #1f2933;
+}
+
+.product-heading {
+    font-family: "Roboto";
+    font-size: 36px;
+    font-weight: 500;
+    color: white;
+}
+
+.product-description {
+    font-family: "Roboto";
+    font-size: 22px;
+    color: white;
+}
+
+.product-button {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    height: 40px;
+    width: 120px;
+    font-family: "Roboto";
+    margin-bottom: 25px;
+}
+
+.products-view-button {
+    background-color: transparent;
+    color: black;
+    border: 2px black solid;
+    border-radius: 5px;
+    height: 40px;
+    width: 120px;
+    font-family: "Roboto";
+    margin: 10px;
+}
+
+.footer-section {
+    background-color: #19232d;
+}
+
+.footer-logo {
+    height: 50px;
+    width: 80px;
+}
+
+.follow-icon {
+    background-color: #202b36;
+    width: 60px;
+    height: 60px;
+    border-radius: 40px;
+    margin: 5px;
+    padding-top: 22px;
+    padding-bottom: 14px;
+    padding-right: 16px;
+    padding-left: 22px;
+}
+
+.icon {
+    font-size: 25px;
+    color: #5a7184;
+}
+
+.small-icon {
+    font-size: 26px;
+    color: #5a7184;
+}
+
+.footer-description {
+    font-family: "Roboto";
+    font-size: 22px;
+    color: #5a7184;
+    text-align: center;
+}
+
+.footer-heading {
+    font-family: "Roboto";
+    font-size: 28px;
+    color: #5a7184;
+    font-weight: 700;
+}
